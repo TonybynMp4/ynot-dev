@@ -1,5 +1,5 @@
 import { Link } from "@/i18n/navigation";
-import { GithubIcon, LinkedinIcon, TwitterIcon } from "lucide-react";
+import { GithubIcon, LinkedinIcon, TwitterIcon } from "@/components/brandIcons";
 import { getTranslations } from "next-intl/server";
 
 export async function Footer() {

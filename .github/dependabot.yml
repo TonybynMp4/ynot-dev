@@ -1,20 +1,24 @@
-# Basic `dependabot.yml` file with
-# minimum configuration for three package managers
-
 version: 2
 updates:
-  # Enable version updates for npm
-  - package-ecosystem: "pnpm"
-    # Look for `package.json` and `lock` files in the `root` directory
-    directory: "/"
-    # Check the npm registry for updates every day (weekdays)
+  - package-ecosystem: npm
+    directory: /
     schedule:
-      interval: "daily"
+      interval: daily
+    # Match pnpm's minimumReleaseAge so Dependabot never proposes a version pnpm would refuse.
+    cooldown:
+      default-days: 1
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # Kept on the 6.x compat build for typescript-eslint and Next; see the @typescript/native alias.
+      - dependency-name: typescript
+        update-types: [version-update:semver-major]
 
-  # Enable version updates for GitHub Actions
-  - package-ecosystem: "github-actions"
-    # Workflow files stored in the default location of `.github/workflows`
-    # You don't need to specify `/.github/workflows` for `directory`. You can use `directory: "/"`.
-    directory: "/"
+  - package-ecosystem: github-actions
+    directory: /
     schedule:
-      interval: "weekly"
+      interval: weekly
+    groups:
+      actions:
+        patterns: ["*"]

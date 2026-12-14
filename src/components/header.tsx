@@ -27,7 +27,7 @@ export async function Header() {
 					</HeaderLink>
 				</LocaleContainer>
 			</nav>
-			<div className="flex space-x-2 items-center mr-2 sm:mr-8">
+			<div className="flex space-x-2 items-center">
 				<LocaleContainer>
 					<ThemeSelector />
 				</LocaleContainer>

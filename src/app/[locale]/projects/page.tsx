@@ -2,7 +2,8 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
-import { CalendarIcon, ClockIcon, GithubIcon, UserCircleIcon } from "lucide-react";
+import { CalendarIcon, ClockIcon, UserCircleIcon } from "lucide-react";
+import { GithubIcon } from "@/components/brandIcons";
 import { getTranslations } from "next-intl/server";
 
 type Project = {

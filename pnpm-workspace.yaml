@@ -1,0 +1,5 @@
+# These never ran install scripts under pnpm 10 either; their prebuilt binaries ship as optional deps.
+allowBuilds:
+  '@parcel/watcher': false
+  '@swc/core': false
+  esbuild: false
