@@ -1,9 +1,10 @@
-import { Spinner } from "@/components/ui/kibo-ui/spinner";
+import { IconLoader2 } from "@tabler/icons-react";
 
 export default function Loading() {
 	return (
-		<main className="flex items-center justify-center h-screen">
-			<Spinner variant="bars" className="size-24" />
+		<main role="status" className="flex flex-1 items-center justify-center py-[30vh]">
+			<IconLoader2 aria-hidden className="size-16 animate-spin text-primary motion-reduce:animate-none" />
+			<span className="sr-only">Loading</span>
 		</main>
 	);
 }

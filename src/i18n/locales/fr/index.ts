@@ -16,9 +16,12 @@ export default {
 		},
 	},
 	footer: {
+		top: "Retour en haut",
+		madeBy: "Conçu et développé par Ynot.",
 		copyright: "Tous droits réservés."
 	},
 	home: {
+		kicker: "Développeur full-stack, étudiant",
 		title: "Bienvenue sur mon portfolio!",
 		subtitle: {
 			text: [
@@ -31,10 +34,11 @@ export default {
 		},
 		cta: "Voir mes projets",
 		cards: {
+			count: "{count, plural, one {# projet} other {# projets}}",
 			title: "Explorez mon travail",
 			portfolio: {
 				title: "Portfolio",
-				description: "Découvrez mes derniers projets Web et apprenez-en davantage sur ce que je peux faire.",
+				description: "Découvrez mes derniers projets et apprenez-en davantage sur ce que je peux faire.",
 				cta: "En savoir plus"
 			},
 			fivem: {
@@ -45,9 +49,20 @@ export default {
 		},
 	},
 	portfolio: {
-		title: "Mes projets Web",
+		filter: {
+			mode: {
+				label: "Correspondance",
+				any: "Au moins une",
+				all: "Toutes",
+			},
+			label: "Filtrer par techno",
+			all: "Tout",
+			results: "{count, plural, =0 {Aucun projet} one {# projet} other {# projets}}",
+		},
+		title: "Mes projets",
 		description: "Projets scolaires, projets personnels.. Mais surtout des projets scolaires..",
 		projectInfo: {
+			source: "Source",
 			date: "Date",
 			duration: "Durée",
 			role: "Mon rôle",
@@ -97,7 +112,7 @@ export default {
 				title: "Portfolio",
 				description: "Bah.. ce site en fait!",
 				date: "Fevrier 2025",
-				duration: "Une nuit et demi",
+				duration: "Quelques jours",
 				role: "Développeur full-stack, Designer, Chef de projet..",
 			},
 			{
@@ -114,9 +129,53 @@ export default {
 				duration: "2 jours",
 				role: "Chef de projet, Développeur full-stack",
 			},
+			{
+				title: "BreakoutGame",
+				description: "Un casse-briques dans le navigateur, construit sur le DOM",
+				date: "Septembre 2025",
+				duration: "2 jours",
+				role: "Développeur solo",
+			},
+			{
+				title: "netflop",
+				description: "Catalogue façon Netflix sur l'API TMDB, avec trois thèmes",
+				date: "Septembre 2025",
+				duration: "3 jours",
+				role: "Développeur solo",
+			},
+			{
+				title: "yAdventures",
+				description: "Datapack Minecraft : les boss donnent des cœurs en plus, et les feux de camp vous soignent",
+				date: "Septembre 2026",
+				duration: "En cours",
+				role: "Développeur solo",
+			},
+			{
+				title: "yAdventures Bosses",
+				description: "Datapack et resource pack Minecraft qui ajoutent trois boss",
+				date: "Septembre 2026",
+				duration: "En cours",
+				role: "Développeur solo",
+			},
+			{
+				title: "yMusic",
+				description: "Lecteur YouTube Music pour ordinateur",
+				date: "Septembre 2026",
+				duration: "En cours, 5 versions publiées",
+				role: "Développeur solo",
+			},
+			{
+				title: "yanvil",
+				description: "Datapack Minecraft : prix fixes à l'enclume, fini le \"Trop cher\"",
+				date: "Octobre 2026",
+				duration: "En cours, 3 versions publiées",
+				role: "Développeur solo",
+			},
 		]
 	},
 	fivem: {
+		kicker: "Il y a quelque temps, sur un serveur lointain, très lointain (2021 à 2024)",
+		notes: "Notes",
 		title: "Mes projets FiveM",
 		context: {
 			intro: {
@@ -150,11 +209,10 @@ export default {
 					"Autour de cette période, l'avenir de FiveM devenait de plus en plus incertain",
 					", ce qui, combiné à mon entrée à l'EFREI, a rendu difficile pour moi de rester motivé au sein du projet.",
 					"Tout cela combiné à des opinions divergentes sur la direction du projet, j'ai finalement décidé de me retirer du projet.",
-					"J'ai continué à travailler sur de petits scripts pendant quelques mois, mais j'ai fini par arrêter complètement. ",
-					"(J'ai replongé dans les jeux vidéo, oups..)",
-					"J'ai toujours énormément de respect et d'appréciation pour le projet et son équipe, et je valorise beaucoup les compétences que j'ai acquises pendant ce temps, notamment dans l'utilisation de Git et GitHub de manière plus ou moins professionnelle.",
-					"Coeur sur eux, ces personnes sont vraiment géniales! ",
-					"Enfin, la plupart d'entre eux en tout cas eheh",
+					"J'ai continué à travailler sur de petits scripts pendant quelques mois, mais j'ai fini par arrêter complètement.",
+					"J'ai toujours énormément de respect et d'appréciation pour le projet et son équipe, et je valorise beaucoup les compétences que j'ai acquises pendant ce temps.",
+					"Plein d'amour pour l'équipe, ce sont vraiment des gens géniaux. ",
+					"Enfin, la plupart.",
 					"Wink wink Manason"
 				]
 			},
@@ -166,6 +224,12 @@ export default {
 			]
 		},
 		projects: {
+			more: {
+				title: "Autres ressources",
+				description: "Des scripts plus petits publiés en chemin.",
+				noImage: "Pas de capture",
+			},
+			features: "Fonctionnalités",
 			title: "Projets",
 			description: "Voici quelques-uns des projets sur lesquels j'ai travaillé pendant mon temps sur FiveM!",
 			cta: "En savoir plus",
