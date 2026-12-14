@@ -1,5 +1,5 @@
 "use client"
-import { GlobeIcon } from "lucide-react";
+import { IconWorld } from "@tabler/icons-react";
 
 import { Button } from "@/components/ui/button";
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu";
@@ -14,8 +14,8 @@ export function LocaleSelector() {
 
 	return (
 		<DropdownMenu>
-			<DropdownMenuTrigger render={<Button variant="outline" size="icon" className="hover:border-primary" />}>
-				<GlobeIcon className="size-[1.2rem]" />
+			<DropdownMenuTrigger render={<Button variant="ghost" size="icon" className="hover:text-primary" />}>
+				<IconWorld className="size-[1.2rem]" />
 				<span className="sr-only">{t('sr_toggle')}</span>
 			</DropdownMenuTrigger>
 			<DropdownMenuContent align="end">

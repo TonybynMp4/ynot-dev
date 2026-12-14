@@ -16,9 +16,12 @@ export default {
 		},
 	},
 	footer: {
+		top: "Back to top",
+		madeBy: "Designed and built by Ynot.",
 		copyright: "All rights reserved."
 	},
 	home: {
+		kicker: "Full-stack developer, student",
 		title: "Welcome to My Portfolio!",
 		subtitle: {
 			text: [
@@ -31,11 +34,12 @@ export default {
 		},
 		cta: "View My Projects",
 		cards: {
+			count: "{count, plural, one {# project} other {# projects}}",
 			title: "Explore My Work",
 			portfolio: {
 				title: "Portfolio",
-				description: "Discover my latest Web projects and learn more about what I can do.",
-				cta: "View Web Projects"
+				description: "Discover my latest projects and learn more about what I can do.",
+				cta: "View Projects"
 			},
 			fivem: {
 				title: "FiveM Work",
@@ -43,11 +47,49 @@ export default {
 				cta: "FiveM Projects"
 			},
 		},
+		onRepeat: {
+			title: "On repeat",
+			subtitle: "A selection of my favorite music. Hit play to listen.",
+			listen: "Listen",
+			play: "Play {album}",
+			stop: "Stop",
+			nowPlaying: "Now playing",
+			open: "YouTube Music",
+			player: "{album}, YouTube player",
+			prev: "Previous album",
+			next: "Next album",
+			pauseAuto: "Pause autoscroll",
+			resumeAuto: "Resume autoscroll",
+			takes: {
+				sundowning: "Where the streaks at the top of this page come from.",
+				tomb: "Heavier and darker, and still gorgeous.",
+				eden: "The one that got everyone talking about them.",
+				iliaiite: "Massive riffs, shoegaze haze, zero filler.",
+				asty: "Their newest record and it hits just as hard.",
+				heroine: "Glamorous, moody, and impossible not to replay.",
+				dreaming: "Late-night coding fuel from start to finish.",
+				trauma: "Hooks that stick in your head for days.",
+				livingThings: "The one that still gets cranked up all these years later.",
+				truthDecay: "Pure energy when you need to power through.",
+				mirrorPark: "Cruising through Los Santos at 2am.",
+			},
+		},
 	},
 	portfolio: {
-		title: "My Web Projects",
+		filter: {
+			mode: {
+				label: "Match",
+				any: "Any",
+				all: "All of them",
+			},
+			label: "Filter by tech",
+			all: "All",
+			results: "{count, plural, =0 {No projects} one {# project} other {# projects}}",
+		},
+		title: "My Projects",
 		description: "School projects, personal projects.. mostly school projects yeah..",
 		projectInfo: {
+			source: "Source",
 			date: "Date",
 			duration: "Duration",
 			role: "My Role",
@@ -97,7 +139,7 @@ export default {
 				title: "Portfolio",
 				description: "Well, this website!",
 				date: "February 2025",
-				duration: "1.5 whole night (for now lol)",
+				duration: "A few days",
 				role: "Full-stack Engineer, Designer, Team Leader",
 			},
 			{
@@ -114,9 +156,53 @@ export default {
 				duration: "2 days",
 				role: "Team Leader, Full-stack Developer",
 			},
+			{
+				title: "BreakoutGame",
+				description: "Breakout in the browser, built on the DOM",
+				date: "September 2025",
+				duration: "2 days",
+				role: "Solo developer",
+			},
+			{
+				title: "netflop",
+				description: "Netflix-style catalogue on the TMDB API, with three themes",
+				date: "September 2025",
+				duration: "3 days",
+				role: "Solo developer",
+			},
+			{
+				title: "yAdventures",
+				description: "Minecraft datapack: bosses give extra hearts, and campfires heal you",
+				date: "September 2026",
+				duration: "Ongoing",
+				role: "Solo developer",
+			},
+			{
+				title: "yAdventures Bosses",
+				description: "Minecraft datapack and resource pack adding three bosses",
+				date: "September 2026",
+				duration: "Ongoing",
+				role: "Solo developer",
+			},
+			{
+				title: "yMusic",
+				description: "Desktop YouTube Music player",
+				date: "September 2026",
+				duration: "Ongoing, 5 releases so far",
+				role: "Solo developer",
+			},
+			{
+				title: "yanvil",
+				description: "Minecraft datapack: fixed anvil prices, no more \"Too Expensive\"",
+				date: "October 2026",
+				duration: "Ongoing, 3 releases so far",
+				role: "Solo developer",
+			},
 		]
 	},
 	fivem: {
+		kicker: "A while ago, on a server far, far away (2021 to 2024)",
+		notes: "Notes",
 		title: "My FiveM Projects",
 		context: {
 			intro: {
@@ -151,11 +237,10 @@ export default {
 					"Around that time, the future of FiveM became increasingly uncertain",
 					", coupled with school, which made it difficult for me to stay motivated.",
 					"Combined with differing opinions on the project's direction, I ultimately decided to step away from the project.",
-					"I continued working on small resources for a few months, but eventually stopped altogether. ",
-					"(Video games got me hooked again, woopsies)",
-					"I still deeply respect and appreciate the project and its team, and value the skills I acquired during that time, particularly in using Git and GitHub effectively.",
-					"Much love to them; they're a really great group of people! ",
-					"well, most of them at least eheh",
+					"I continued working on small resources for a few months, but eventually stopped altogether.",
+					"I still deeply respect and appreciate the project and its team, and value the skills I acquired during that time.",
+					"Big love to the team, they're genuinely great people. ",
+					"Well, most of them.",
 					"Wink wink Manason"
 				]
 			},
@@ -167,6 +252,12 @@ export default {
 			]
 		},
 		projects: {
+			more: {
+				title: "More resources",
+				description: "Smaller scripts I released along the way.",
+				noImage: "No screenshot",
+			},
+			features: "Features",
 			title: "Projects",
 			description: "Here are some of the projects I worked on during my time on FiveM!",
 			cta: "Learn More",

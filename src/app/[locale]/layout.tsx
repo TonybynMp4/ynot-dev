@@ -9,6 +9,12 @@ import { ThemeProvider } from "@/components/themeProvider";
 import { routing } from "@/i18n/routing";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { notFound } from "next/navigation";
+import { Bricolage_Grotesque, Geist, Geist_Mono } from "next/font/google";
+
+const geist = Geist({ subsets: ["latin"], variable: "--font-geist" });
+const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" });
+const bricolage = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font-bricolage", axes: ["opsz", "wdth"] });
+
 export const metadata: Metadata = {
 	title: {
 		default: "Ynot",
@@ -41,11 +47,11 @@ export default async function RootLayout({
 	setRequestLocale(locale);
 
 	return (
-		<html lang={locale} suppressHydrationWarning>
+		<html lang={locale} suppressHydrationWarning className={`${geist.variable} ${geistMono.variable} ${bricolage.variable}`}>
 			<head>
 				<meta name="google-site-verification" content="v7ACOTonya3IyLeyDbTJERuNPGL98r4f4l6vozdSa3g" />
 			</head>
-			<body>
+			<body className="flex min-h-dvh flex-col">
 				<ThemeProvider attribute="class" defaultTheme="system" enableSystem>
 					<NextIntlClientProvider>
 						<Header />

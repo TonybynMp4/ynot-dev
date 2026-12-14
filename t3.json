@@ -1,0 +1,29 @@
+{
+  "$schema": "https://t3.codes/schema/t3.json",
+  "scripts": [
+    {
+      "name": "Setup Worktree",
+      "command": "pnpm install --frozen-lockfile",
+      "icon": "configure",
+      "runOnWorktreeCreate": true
+    },
+    {
+      "name": "Dev",
+      "command": "NEXT_PUBLIC_BASE_URL=http://localhost:3000 pnpm dev",
+      "icon": "play",
+      "previewUrl": "http://localhost:3000",
+      "autoOpenPreview": true,
+      "stopOnSettle": true
+    },
+    {
+      "name": "Check",
+      "command": "pnpm run check && pnpm run locales:check",
+      "icon": "lint"
+    },
+    {
+      "name": "Build",
+      "command": "NEXT_PUBLIC_BASE_URL=https://y-not.dev pnpm run build",
+      "icon": "build"
+    }
+  ]
+}
