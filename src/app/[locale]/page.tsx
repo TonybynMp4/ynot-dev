@@ -1,4 +1,4 @@
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { Card, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { Link } from "@/i18n/navigation";
@@ -34,25 +34,25 @@ export default async function Home() {
 					<br />
 					&ldquo;{t("subtitle.text.3")}&rdquo;
 				</p>
-				<Button asChild>
-					<Link href="/projects">{t("cta")}</Link>
-				</Button>
+				<Link href="/projects" className={buttonVariants()}>
+					{t("cta")}
+				</Link>
 			</section>
 
-			<section className="max-w-3xl bg-background/80 rounded-xl p-2 lg:p-4 mx-4 lg:mx-0">
+			<section className="w-[min(48rem,calc(100%-2rem))] bg-background/80 rounded-xl p-2 lg:p-4">
 				<h2 className="text-2xl font-semibold mb-4">{t("cards.title")}</h2>
 				<div className="flex flex-col space-y-8 md:flex-row md:space-x-8 md:space-y-0">
 					{
 						cards.map(({scope, href}, key) => (
-							<Card key={key}>
+							<Card key={key} className="flex-1">
 								<CardHeader>
 									<CardTitle>{t(`cards.${scope}.title`)}</CardTitle>
 									<CardDescription>{t(`cards.${scope}.description`)}</CardDescription>
 								</CardHeader>
 								<CardFooter>
-									<Button asChild variant="outline">
-										<Link href={href}>{t(`cards.${scope}.cta`)}</Link>
-									</Button>
+									<Link href={href} className={buttonVariants({ variant: "outline" })}>
+										{t(`cards.${scope}.cta`)}
+									</Link>
 								</CardFooter>
 							</Card>
 						))

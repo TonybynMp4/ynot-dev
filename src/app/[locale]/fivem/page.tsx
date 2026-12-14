@@ -1,8 +1,9 @@
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
 import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
 import { cn } from "@/lib/utils";
+import { Link } from "@/i18n/navigation";
 import { getTranslations } from "next-intl/server";
 
 type Project = {
@@ -72,7 +73,7 @@ export default async function FiveMPage() {
 					{t("context.intro.content.4")}<a className="link" href="https://qbox-project.github.io/" target="_blank" rel="noopener noreferrer">{t("context.intro.content.5")}</a>.
 				</p>
 
-				<Accordion type="single" collapsible>
+				<Accordion>
 					<AccordionItem value="item-1">
 						<AccordionTrigger>
 							<h3 className="text-lg sm:text-xl font-semibold">
@@ -174,11 +175,9 @@ export default async function FiveMPage() {
 									<li key={featureIndex}>{feature}</li>
 								))}
 							</ul>
-							<Button asChild variant="default" className="ml-8 mt-6">
-								<a href={project.link} target="_blank" rel="noopener noreferrer">
-									{t("projects.cta")}
-								</a>
-							</Button>
+							<Link href={project.link} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ variant: "default" }), "ml-8 mt-6")}>
+								{t("projects.cta")}
+							</Link>
 						</div>
 					</article>
 				))}

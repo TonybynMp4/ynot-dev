@@ -14,13 +14,13 @@ export async function Header() {
 						<HomeIcon />
 					</HeaderLink>
 				</LocaleContainer>
-				<Separator decorative orientation="vertical" className="h-3" />
+				<Separator orientation="vertical" className="h-3" />
 				<LocaleContainer>
 					<HeaderLink localeKey="projects" path="/projects">
 						<ListCheckIcon />
 					</HeaderLink>
 				</LocaleContainer>
-				<Separator decorative orientation="vertical" className="h-3" />
+				<Separator orientation="vertical" className="h-3" />
 				<LocaleContainer>
 					<HeaderLink localeKey="fivem" path="/fivem">
 						<Gamepad2Icon />
@@ -31,7 +31,7 @@ export async function Header() {
 				<LocaleContainer>
 					<ThemeSelector />
 				</LocaleContainer>
-				<Separator decorative orientation="vertical" className="h-5" />
+				<Separator orientation="vertical" className="h-5" />
 				<LocaleContainer>
 					<LocaleSelector />
 				</LocaleContainer>

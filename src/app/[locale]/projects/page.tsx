@@ -1,5 +1,6 @@
 import { Badge } from "@/components/ui/badge";
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Link } from "@/i18n/navigation";
 import { CalendarIcon, ClockIcon, UserCircleIcon } from "lucide-react";
@@ -144,18 +145,14 @@ export default async function PortfolioPage() {
 							</div>
 						</CardContent>
 						<CardFooter className="flex justify-between">
-							<Button variant="outline" size="sm" asChild className="hover:text-primary hover:border-primary">
-								<Link href={project.github} target="_blank" rel="noopener noreferrer">
-									<GithubIcon className="h-4 w-4 mr-2" />
-									GitHub
-								</Link>
-							</Button>
+							<Link href={project.github} target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ variant: "outline", size: "sm" }), "hover:text-primary hover:border-primary")}>
+								<GithubIcon className="h-4 w-4 mr-2" />
+								GitHub
+							</Link>
 							{project.url && (
-								<Button variant="secondary" size="sm" asChild>
-									<Link href={project.url} target="_blank" rel="noopener noreferrer">
-										{t("projectInfo.readMore")}
-									</Link>
-								</Button>
+								<Link href={project.url} target="_blank" rel="noopener noreferrer" className={buttonVariants({ variant: "secondary", size: "sm" })}>
+									{t("projectInfo.readMore")}
+								</Link>
 							)}
 						</CardFooter>
 					</Card>

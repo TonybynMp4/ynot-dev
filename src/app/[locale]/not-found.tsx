@@ -1,4 +1,5 @@
-import { Button } from "@/components/ui/button";
+import { buttonVariants } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 import { Link } from "@/i18n/navigation";
 import { ArrowLeftIcon } from "lucide-react";
 
@@ -16,11 +17,9 @@ export default function NotFound() {
 						This page could not be found.
 					</p>
 				</div>
-				<Button asChild variant="outline" className="mt-4">
-					<Link href="/" className="flex items-center gap-2">
-						<ArrowLeftIcon /> Retour à l&apos;accueil
-					</Link>
-				</Button>
+				<Link href="/" className={cn(buttonVariants({ variant: "outline" }), "mt-4")}>
+					<ArrowLeftIcon /> Retour à l&apos;accueil
+				</Link>
 			</section>
 		</main>
 	);
