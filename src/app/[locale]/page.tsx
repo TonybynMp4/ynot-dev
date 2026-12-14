@@ -1,7 +1,9 @@
 import { IconArrowRight, IconArrowUpRight } from "@tabler/icons-react";
+import { OnRepeat } from "@/components/onRepeat";
 import { StreakColumn } from "@/components/streakColumn";
 import { buttonVariants } from "@/components/ui/button";
 import { Tooltip, TooltipContent, TooltipProvider, TooltipTrigger } from "@/components/ui/tooltip";
+import { onRepeat } from "@/data/music";
 import { fivemProjects, webProjects } from "@/data/projects";
 import { Link } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
@@ -26,7 +28,7 @@ export default async function Home() {
 		<main className="flex-1">
 			<section className="relative isolate mx-auto max-w-7xl overflow-clip px-4 pt-12 pb-16 sm:px-8 sm:pt-20">
 				{/* Decorative streak column behind the wordmark. */}
-				<StreakColumn className="pointer-events-none absolute inset-y-0 right-0 -z-10 h-full w-[min(55vw,26rem)] text-foreground opacity-25 sm:right-[6%] sm:opacity-90" />
+				<StreakColumn className="pointer-events-none absolute inset-y-0 right-0 -z-10 h-full w-[min(55vw,22rem)] text-foreground opacity-15 sm:right-[4%] xl:opacity-90" />
 				<p className="eyebrow rise flex items-center gap-3">
 					<span className="inline-block size-2 rounded-full bg-primary" />
 					{t("kicker")}
@@ -104,6 +106,14 @@ export default async function Home() {
 						</Link>
 					))}
 				</div>
+			</section>
+
+			<section className="mx-auto max-w-7xl px-4 pt-24 pb-8 sm:px-8">
+				<div className="reveal mb-8 flex flex-wrap items-end justify-between gap-4 border-b border-foreground/80 pb-6">
+					<h2 className="font-display text-5xl font-extrabold tracking-tight sm:text-7xl">{t("onRepeat.title")}</h2>
+					<p className="max-w-sm text-muted-foreground">{t("onRepeat.subtitle")}</p>
+				</div>
+				<OnRepeat albums={onRepeat} />
 			</section>
 		</main>
 	)

@@ -47,6 +47,33 @@ export default {
 				cta: "FiveM Projects"
 			},
 		},
+		onRepeat: {
+			title: "On repeat",
+			subtitle: "A selection of my favorite music. Hit play to listen.",
+			listen: "Listen",
+			play: "Play {album}",
+			stop: "Stop",
+			nowPlaying: "Now playing",
+			open: "YouTube Music",
+			player: "{album}, YouTube player",
+			prev: "Previous album",
+			next: "Next album",
+			pauseAuto: "Pause autoscroll",
+			resumeAuto: "Resume autoscroll",
+			takes: {
+				sundowning: "Where the streaks at the top of this page come from.",
+				tomb: "Heavier and darker, and still gorgeous.",
+				eden: "The one that got everyone talking about them.",
+				iliaiite: "Massive riffs, shoegaze haze, zero filler.",
+				asty: "Their newest record and it hits just as hard.",
+				heroine: "Glamorous, moody, and impossible not to replay.",
+				dreaming: "Late-night coding fuel from start to finish.",
+				trauma: "Hooks that stick in your head for days.",
+				livingThings: "The one that still gets cranked up all these years later.",
+				truthDecay: "Pure energy when you need to power through.",
+				mirrorPark: "Cruising through Los Santos at 2am.",
+			},
+		},
 	},
 	portfolio: {
 		filter: {

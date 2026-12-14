@@ -98,23 +98,28 @@ export function ProjectIndex({ projects, tech, initialSelected = [], initialMode
 						})}
 					</fieldset>
 					{selected.length > 1 && (
-						<div role="radiogroup" aria-label={t("filter.mode.label")} className="flex shrink-0 rounded-full border border-foreground/25 p-0.5 font-mono text-xs">
+						<fieldset className="flex shrink-0 rounded-full border border-foreground/25 p-0.5 font-mono text-xs">
+							<legend className="sr-only">{t("filter.mode.label")}</legend>
 							{(["any", "all"] as const).map((option) => (
-								<button
+								<label
 									key={option}
-									type="button"
-									role="radio"
-									aria-checked={mode === option}
-									onClick={() => apply(selected, option)}
 									className={cn(
-										"rounded-full px-2.5 py-0.5 transition-colors",
+										"cursor-pointer rounded-full px-2.5 py-0.5 transition-colors has-focus-visible:outline-2 has-focus-visible:outline-offset-2 has-focus-visible:outline-ring",
 										mode === option ? "bg-foreground text-background" : "hover:text-primary",
 									)}
 								>
+									<input
+										type="radio"
+										name="tech-match-mode"
+										value={option}
+										checked={mode === option}
+										onChange={() => apply(selected, option)}
+										className="sr-only"
+									/>
 									{t(`filter.mode.${option}`)}
-								</button>
+								</label>
 							))}
-						</div>
+						</fieldset>
 					)}
 					<p className="eyebrow shrink-0 tabular-nums" aria-live="polite">
 						{t("filter.results", { count: visible.length })}

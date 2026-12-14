@@ -47,6 +47,33 @@ export default {
 				cta: "En savoir plus"
 			},
 		},
+		onRepeat: {
+			title: "En boucle",
+			subtitle: "Une sélection de mes musiques préférées. Cliquez sur lecture pour écouter.",
+			listen: "Écouter",
+			play: "Écouter {album}",
+			stop: "Arrêter",
+			nowPlaying: "En lecture",
+			open: "YouTube Music",
+			player: "{album}, lecteur YouTube",
+			prev: "Album précédent",
+			next: "Album suivant",
+			pauseAuto: "Mettre en pause le défilement",
+			resumeAuto: "Reprendre le défilement",
+			takes: {
+				sundowning: "C'est de là que viennent les traits en haut de cette page.",
+				tomb: "Plus lourd, plus sombre, et toujours magnifique.",
+				eden: "Celui qui a fait parler d'eux partout.",
+				iliaiite: "Des riffs énormes, une brume shoegaze, zéro remplissage.",
+				asty: "Leur dernier album, et il tape tout aussi fort.",
+				heroine: "Sombre, cinématique, impossible de ne pas le relancer.",
+				dreaming: "Le carburant parfait pour coder tard le soir.",
+				trauma: "Des refrains qui restent en tête pendant des jours.",
+				livingThings: "Celui qu'on met encore à fond toutes ces années plus tard.",
+				truthDecay: "De l'énergie pure quand il faut avancer.",
+				mirrorPark: "En croisière dans Los Santos à 2h du matin.",
+			},
+		},
 	},
 	portfolio: {
 		filter: {

@@ -306,6 +306,72 @@
 	}
 }
 
+/* "Now playing" equalizer. Only shows while the visitor has started an album, next to its Stop button. */
+.eq {
+	display: inline-flex;
+	align-items: flex-end;
+	gap: 2px;
+	height: 0.75rem;
+
+	& > span {
+		width: 3px;
+		height: 100%;
+		background: currentColor;
+		transform-origin: bottom;
+		transform: scaleY(0.5);
+	}
+}
+
+@media (prefers-reduced-motion: no-preference) {
+	.eq > span {
+		animation: eq 900ms ease-in-out infinite alternate;
+
+		&:nth-child(2) {
+			animation-delay: -300ms;
+		}
+
+		&:nth-child(3) {
+			animation-delay: -600ms;
+		}
+	}
+}
+
+@keyframes eq {
+	from {
+		transform: scaleY(0.25);
+	}
+	to {
+		transform: scaleY(1);
+	}
+}
+
+.no-scrollbar {
+	scrollbar-width: none;
+
+	&::-webkit-scrollbar {
+		display: none;
+	}
+}
+
+@keyframes progress-fill {
+	from {
+		transform: scaleX(0);
+	}
+	to {
+		transform: scaleX(1);
+	}
+}
+
+.carousel-progress {
+	transform-origin: left;
+	transform: scaleX(0);
+	animation: progress-fill var(--duration, 5000ms) linear forwards;
+}
+
+.carousel-progress[data-paused="true"] {
+	animation-play-state: paused;
+}
+
 /* Staggered entrance on load for hero pieces. */
 @media (prefers-reduced-motion: no-preference) {
 	.rise {
