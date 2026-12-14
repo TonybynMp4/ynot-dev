@@ -10,13 +10,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v7
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: pnpm
 
       - name: Install Dependencies
-        run: npm install
+        run: pnpm install
 
       - name: JSONify Locales
-        run: npm run locales:JSONify
+        run: pnpm run locales:JSONify
 
       - name: Check Locales
-        run: npm run locales:check
+        run: pnpm run locales:check

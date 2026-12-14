@@ -14,11 +14,9 @@ export function LocaleSelector() {
 
 	return (
 		<DropdownMenu>
-			<DropdownMenuTrigger asChild>
-				<Button variant="outline" size="icon" className="hover:border-primary">
-					<GlobeIcon className="size-[1.2rem]" />
-					<span className="sr-only">{t('sr_toggle')}</span>
-				</Button>
+			<DropdownMenuTrigger render={<Button variant="outline" size="icon" className="hover:border-primary" />}>
+				<GlobeIcon className="size-[1.2rem]" />
+				<span className="sr-only">{t('sr_toggle')}</span>
 			</DropdownMenuTrigger>
 			<DropdownMenuContent align="end">
 				{locales.map((locale) => (
