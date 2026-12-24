@@ -189,8 +189,8 @@ importers:
         specifier: ^1.10.0
         version: 1.10.0(@types/react@19.3.4)(date-fns@4.4.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@hookform/resolvers':
-        specifier: ^7.0.25
-        version: 7.0.25(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
+        specifier: ^7.0.26
+        version: 7.0.26(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)
       '@t3-oss/env-nextjs':
         specifier: ^0.13.11
         version: 0.13.11(@typescript/typescript6@6.0.2)(zod@4.6.7)
@@ -213,8 +213,8 @@ importers:
         specifier: ^16.5.3
         version: 16.5.3(@babel/core@7.29.19(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       next-intl:
-        specifier: ^4.17.4
-        version: 4.17.4(@swc/helpers@0.5.24)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.19(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+        specifier: ^4.17.5
+        version: 4.17.5(@swc/helpers@0.5.24)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.19(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
       next-themes:
         specifier: ^0.4.6
         version: 0.4.6(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -593,8 +593,8 @@ packages:
       ts-jest:
         optional: true
 
-  '@hookform/resolvers@7.0.25':
-    resolution: {integrity: sha512-sC3RennrJRsos764wuWyEV59mgXaiGJHuBJmjqtjT8wEFsdBucNA9LGDzzjM5v61hSD5MfOGrPhuucZ5U53lnA==}
+  '@hookform/resolvers@7.0.26':
+    resolution: {integrity: sha512-vPU1hFNXVy3/5BVYpfSy2qyk0bbH+riBT5aDUcFBkaHpvcwjoLYkX+CGBgPEni4v1j1ARVBvquXRxHZd1twlFw==}
     peerDependencies:
       '@standard-schema/spec': ^1.0.0
       '@vinejs/vine': ^2.0.0 || ^3.0.0 || ^4.0.0
@@ -2501,8 +2501,8 @@ packages:
     resolution: {integrity: sha512-NMPBRMJgiQHjbd8phG3Vebdx4kZ1H121rbl5IkMqeOsahptB9BKo/d7oJ3zTXqTgagn2bWlNSXkh0QUGM31RYg==}
     engines: {node: '>=18'}
 
-  next-intl@4.17.4:
-    resolution: {integrity: sha512-JgC3W+ll4/zdQoHY/J9V1AE2Wkj4wc9vFxJPKzG0I4ZP8UG1bUfu9/ghLYrIpGJU5jptNIvbtCRv9YAVZY/4kQ==}
+  next-intl@4.17.5:
+    resolution: {integrity: sha512-W4SNURAA3Z6Y3T44EyAbwijM4qrPO/UmjkoKw9yfcPxFrmiqwQAq0jHFRId3HxigNF8c3HpZpHcCl+tEZEMIGw==}
     peerDependencies:
       '@types/react': ^16.8.0 || ^17.0.0 || ^18.0.0 || ^19.0.0
       next: ^12.0.0 || ^13.0.0 || ^14.0.0 || ^15.0.0 || ^16.0.0
@@ -3469,7 +3469,7 @@ snapshots:
       json-stable-stringify: 1.3.0
       typescript: 5.9.3
 
-  '@hookform/resolvers@7.0.25(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
+  '@hookform/resolvers@7.0.26(ajv-formats@2.1.1(ajv@8.20.0))(ajv@8.20.0)(react-hook-form@7.93.0(@types/react@19.3.4)(react@19.3.1))(zod@4.6.7)':
     dependencies:
       '@standard-schema/utils': 0.3.0
       react-hook-form: 7.93.0(@types/react@19.3.4)(react@19.3.1)
@@ -4864,7 +4864,7 @@ snapshots:
     dependencies:
       content-type: 2.1.0
 
-  next-intl@4.17.4(@swc/helpers@0.5.24)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.19(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
+  next-intl@4.17.5(@swc/helpers@0.5.24)(@types/react@19.3.4)(next@16.5.3(@babel/core@7.29.19(supports-color@7.2.0))(@opentelemetry/api@1.9.1)(@types/node@26.6.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1):
     dependencies:
       '@eloqnt/extractor': 0.1.2(@swc/helpers@0.5.24)
       '@eloqnt/icu-minify': 4.16.1
