@@ -19,9 +19,9 @@
 	},
 	"dependencies": {
 		"@base-ui/react": "^1.10.0",
-		"@hookform/resolvers": "^7.1.0",
+		"@hookform/resolvers": "^7.1.2",
 		"@t3-oss/env-nextjs": "^0.13.11",
-		"@tabler/icons-react": "^3.64.0",
+		"@tabler/icons-react": "^3.65.0",
 		"@tailwindcss/postcss": "^4.3.5",
 		"class-variance-authority": "^0.7.1",
 		"cn": "^0.5.2",
